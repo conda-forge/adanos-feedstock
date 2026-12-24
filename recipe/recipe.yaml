@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.8.1"
+  version: "2.10.0"
 
 package:
   name: adanos
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/a/adanos/adanos-${{ version }}.tar.gz
-  sha256: eb2ec02a6429b1d2c5160da59d72d99d238060cd67dbea0772270ed7588a2fc2
+  sha256: d517b6646e9d4039dc82dac8999503b65881c056dffc9df39a3012d141309ae7
 
 build:
   noarch: python
